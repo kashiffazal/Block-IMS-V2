@@ -1,0 +1,277 @@
+.coa_module {
+  position: relative;
+  // .add_new_ac_btn {
+  //   position: absolute;
+  //   right: 0;
+  //   z-index: 10;
+  // }
+  // .coa_list_tabs {
+  //   // margin-top:10px;
+  //   .ant-tabs-nav {
+  //     height: 50px !important;
+  //     .ant-tabs-tab {
+  //       padding-top: 7px !important;
+  //       height: 50px !important;
+  //     }
+  //   }
+  // }
+
+  .treeview-container,
+  .treeview-details-container {
+    border: 1px solid #c3c3c3;
+    padding: 10px;
+    border-radius: 5px;
+    -webkit-box-shadow: 0 8px 6px -6px black;
+    -moz-box-shadow: 0 8px 6px -6px black;
+    box-shadow: 0 8px 6px -6px #d6d6d6;
+    max-height: 302px;
+
+    .treeview-loading-content {
+      height: 166px;
+    }
+  }
+
+  .treeview-details-container {
+    // padding: 15px 25px;
+    max-height: unset;
+  }
+
+  .detail-no-preview {
+    height: 140px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #595858;
+
+    .las {
+      text-align: center;
+      display: block;
+      font-size: 80px;
+    }
+  }
+
+  .listFields {
+    .c_k_table_0 .tableStyles-1 tr td // .c_k_table_0 .tableStyles-1 tr th 
+
+      {
+      padding: 0px 8px;
+    }
+
+    .c_k_table_0 .tableStyles-1 tr td:nth-last-child(1),
+    // .c_k_table_0 .tableStyles-1 tr th:nth-last-child(1),
+    .c_k_table_0 .tableStyles-1 tr td:nth-last-child(2) // .c_k_table_0 .tableStyles-1 tr th:nth-last-child(2) 
+
+      {
+      padding: 0px 0px;
+      background: #fafafa;
+    }
+
+    .submitBtn {
+      position: absolute;
+      bottom: 35px;
+    }
+  }
+
+  .balanceTableField {
+    // border: 1px solid red !important;
+
+    // width: 100%;
+    padding: 0px 0px;
+    margin: 0px 0px !important;
+
+    // .ant-input-number-input-wrap{
+    //   // border:1px solid red;
+    // }
+    .ant-input-number,
+    .ant-picker {
+      border: unset;
+      border-radius: 0px;
+      box-shadow: unset;
+      // border-bottom: 1px solid red;
+      padding-top: 2px;
+      height: 32px;
+    }
+
+    .ant-picker {
+      padding: 0px;
+    }
+
+    .ant-input-number-input,
+    .ant-picker-input {
+      text-align: right;
+      padding: 0px 8px 3px 8px;
+      font-size: 12px;
+    }
+
+    .ant-picker-input {
+      input {
+        font-size: 12px;
+        text-align: right;
+        padding-top: 4px;
+      }
+
+      .ant-picker-clear {
+        right: 8px;
+        top: 12px;
+      }
+
+      // .ant-picker-suffix,
+      // .ant-picker-clear{
+      //   display: none;
+      // }
+    }
+  }
+
+  .balancePlaceholder {
+    height: 33px;
+    display: flex;
+    align-items: center;
+    padding: 7px 8px;
+    justify-content: flex-end;
+  }
+
+  // /* Chrome, Safari, Edge, Opera */
+  // .balanceTableField::-webkit-outer-spin-button,
+  // .balanceTableField::-webkit-inner-spin-button {
+  //   -webkit-appearance: none;
+  //   margin: 0;
+  // }
+  // /* Firefox */
+  // .balanceTableField {
+  //   -moz-appearance: textfield;
+  // }
+
+  .addNewAccountBtn {
+    font-size: 14px;
+    margin-bottom: 10px;
+    // border-radius: 4px 4px 0px 0px;
+  }
+}
+
+//End coaMakeGroupAc
+
+.coa_module_modal {
+  .add_new_label {
+    float: right;
+    font-size: 11px;
+    position: relative;
+    z-index: 10;
+    height: 21px;
+  }
+
+  .add_new_icon {
+    font-size: 14px;
+    position: relative;
+    top: 1px;
+  }
+
+  .itemMultiFieldContainer {
+    margin: 0 !important;
+    border: 1px dashed #d8d8d8;
+    background: #f9f9f9;
+    margin-bottom: 2px;
+    padding: 10px 10px 0px 10px;
+    margin-bottom: 1px !important;
+  }
+
+  .itemMultiFieldContainer:last-child {
+    margin-bottom: 15px !important;
+  }
+
+  .infoLabel {
+    font-size: 10px;
+    position: absolute;
+    top: 4px;
+    right: 15px;
+    color: #969696;
+  }
+
+  .divider-label {
+    width: 100%;
+    border: 1px dashed #9f9f9f;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin: 0px 8px 10px 8px;
+    background: #f0f0f0;
+    font-weight: 500;
+  }
+  .noCheckBoxLabel{
+    margin: unset;
+   .ant-form-item-label{
+      display: none;
+    }
+  }
+  .item-container {
+    border: 1px solid #b8b8b8;
+    background-color: #f7f7f7;
+    padding: 12px 12px 10px 12px;
+    // margin: 0px -12px 10px -12px;
+    border-radius: 5px;
+    margin-bottom:15px;
+    .heading{
+      border-bottom: 1px solid #b8b8b8;
+      margin: -12px;
+      margin-bottom: 12px;
+      text-align: center;
+      padding: 5px 0px;
+      background: #f0f0f0;
+      border-radius: 5px 5px 0px 0px;
+    }
+    .item-container-row {
+      border-bottom: 1px dashed #b8b8b8;
+      margin-bottom: 10px;
+      &:last-child{
+        border:unset;
+        margin:unset;
+      }
+      .opStockLabel{
+        border: 4px double #b8b8b8;
+        height: 60px;
+        align-items: center;
+        display: flex;
+        justify-content: center;
+        border-radius: 5px;
+        background: #d7deff;
+      }
+      .opStockLabelLine{
+        background: #f0f0f0;
+        text-align: center;
+        border: 1px solid #b8b8b8;
+        border-right: unset;
+        border-left: unset;
+        font-weight: 500;
+        padding: 3px 0px;
+        margin: 0px -12px;
+        margin-bottom: 15px;
+      }
+    }
+  }
+}
+
+.coa_item-details-container {
+  border: 1px dotted #a0a0a0;
+  padding: 10px 15px;
+  background: #f9f9f9;
+  border-radius: 5px;
+  margin: 12px 0px;
+  font-size: 12px;
+}
+
+.mobile-web-view-container {
+  @media (max-width: 576px) {
+    .treeview-container .ant-tree-list-holder-inner {
+      width: max-content;
+    }
+  }
+}
+
+.mobile-web-view-container {
+  @media (max-width: 576px) {
+    .addNewAccountBtn {
+      width: 100%;
+      border-radius: 5px;
+      font-size: 12px;
+      margin: 0px;
+    }
+  }
+}

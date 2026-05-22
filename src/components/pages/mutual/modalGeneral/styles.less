@@ -1,0 +1,118 @@
+@import "../../../../css/less-variables.less";
+
+.custom-modal-container {
+  .modal-modern-title,
+  .modal-modern-title-for-view-details {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #d2d2d2;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    .second {
+      margin-top: -10px;
+    }
+    .title {
+      display: block;
+      font-size: 22px;
+      margin-bottom: -6px;
+      font-weight: 600;
+      margin-top: -10px;
+    }
+    .sub-title, .sub-title-right {
+      display: block;
+      font-size: 16px;
+      font-weight: 400;
+    }
+    .title-right {
+      display: block;
+      font-size: 18px;
+      margin-bottom: -6px;
+      font-weight: 600;
+      margin-top: -10px;
+    }
+    .bullet-color-pending,
+    .bullet-color-success {
+      background: @pending-color;
+      width: 12px;
+      height: 12px;
+      border-radius: 4px;
+      display: inline-block;
+      position: relative;
+      top: 1px;
+    }
+    .bullet-color-success {
+      background: @success-color;
+    }
+    @media (max-width: 576px) {
+      display: block;
+      padding: 10px;
+      text-align: center;
+      .pdf-btn {
+        width: 100%;
+        margin-top: 5px;
+      }
+      .second {
+        margin: 0px;
+      }
+      .title {
+        font-size: 20px;
+      }
+      .sub-title {
+        font-size: 14px;
+        margin-top: 3px;
+      }
+    }
+    //End media query 576
+    @media (max-width: 500px) {
+      .title {
+        font-size: 16px;
+      }
+    }//End media query 500
+    @media (max-width: 350px) {
+      .title {
+        font-size: 14px;
+      }
+    }//End media query 350
+  }
+
+  //End modal-modern-title
+  .modal-modern-title-for-view-details {
+    border: unset;
+    margin: unset;
+  }//End modal-modern-title-for-view-details
+
+  .ant-modal-close, .ant-modal-footer {
+    display: none;
+  }
+  
+  .hide-header-close-btn {
+    border: 3px solid white;
+    position: absolute;
+    right: -10px;
+    top: -10px;
+    width: 30px;
+    height: 30px;
+    border-radius: 20px;
+    font-size: 14px;
+    background: #524b4b;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  @media (max-width: 576px) {
+    .hide-header-close-btn {
+      right: 0px;
+    }
+  }//End 576
+
+  .pdfIframe {
+    width: 100%;
+    border: unset;
+    height: 520px;
+    border-radius: 5px;
+    border-bottom: 1px solid #cacaca;
+  }
+}//End custom-modal-container

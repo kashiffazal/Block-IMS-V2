@@ -1,0 +1,151 @@
+{
+  "general": {
+    "selectedTransactionYear": "2022,2023,2024",
+    "currentTransactionYear" : true,
+    "googleDocViewerForPDF": false
+  },
+  "addCOA": {
+    "contractPrefix": ["C#", "C #", "c#", "c #", "C # ", "lc", "LC"],
+    "showItemFieldOnContPre": true,
+    "showItemFieldOnChange": true,
+    "treeviewCategoryAsParentGroup": false,
+    "treeviewCategoryAsSuffix": true
+  },
+  "formSetting": {
+    "po": {
+      "resetDateOnSubmit": false,
+      "separateDelivery": true,
+      "step": true,
+      "allowClickOnSteps": true,
+      "setpAsSections": true,
+      "stepOrSectionTitle": {
+        "title1": "Item Details",
+        "desc1": "This is description",
+        "title2": "Buyer on account-2",
+        "desc2": "This is description-2",
+        "title3": "Purchase Details-3",
+        "desc3": "This is description-3",
+        "title4": "Delivery Method-4",
+        "desc4": "This is description-4"
+      }
+    },
+    "so": {
+      "resetDateOnSubmit": false,
+      "separateDelivery": true,
+      "step": true,
+      "allowClickOnSteps": true,
+      "setpAsSections": true,
+      "stepOrSectionTitle": {
+        "title1": "Item Details",
+        "desc1": "This is description-1",
+        "title2": "Buyer on account-2",
+        "desc2": "This is description-2",
+        "title3": "Purchase Details-3",
+        "desc3": "This is description-3",
+        "title4": "Delivery Method-4",
+        "desc4": "This is description-4"
+      }
+    },
+    "py": {
+      "resetDateOnSubmit": false
+    },
+    "re": {
+      "resetDateOnSubmit": false
+    },
+    "ex": {
+      "resetDateOnSubmit": false
+    },
+    "ch": {
+      "resetDateOnSubmit": false
+    },
+    "gj": {
+      "resetDateOnSubmit": false
+    }
+  },
+  "logSetting": {
+    "po": {
+      "tableIndividualColFilter": {
+        "allow": true,
+        "filterByTypeOrSelect": "select",
+        "filterByTypeRunTime" : true
+      }
+    },
+    "por": {
+      "tableIndividualColFilter": {
+        "allow": true,
+        "filterByTypeOrSelect": "select",
+        "filterByTypeRunTime" : true
+      }
+    },
+    "so": {
+      "tableIndividualColFilter": {
+        "allow": true,
+        "filterByTypeOrSelect": "select",
+        "filterByTypeRunTime" : true
+      }
+    },
+    "sor": {
+      "tableIndividualColFilter": {
+        "allow": true,
+        "filterByTypeOrSelect": "select",
+        "filterByTypeRunTime" : true
+      }
+    },
+    "py": {
+      "tableIndividualColFilter": {
+        "allow": true,
+        "filterByTypeOrSelect": "select",
+        "filterByTypeRunTime" : true
+      }
+    },
+    "re": {
+      "tableIndividualColFilter": {
+        "allow": true,
+        "filterByTypeOrSelect": "select",
+        "filterByTypeRunTime" : true
+      }
+    },
+    "rep": {
+      "tableIndividualColFilter": {
+        "allow": true,
+        "filterByTypeOrSelect": "select",
+        "filterByTypeRunTime" : true
+      }
+    },
+    "ex": {
+      "tableIndividualColFilter": {
+        "allow": true,
+        "filterByTypeOrSelect": "select",
+        "filterByTypeRunTime" : true
+      }
+    },
+    "ch": {
+      "tableIndividualColFilter": {
+        "allow": true,
+        "filterByTypeOrSelect": "select",
+        "filterByTypeRunTime" : true
+      }
+    },
+    "gj": {
+      "tableIndividualColFilter": {
+        "allow": true,
+        "filterByTypeOrSelect": "select",
+        "filterByTypeRunTime" : true
+      }
+    },
+    "userManagement": {
+      "tableIndividualColFilter": {
+        "allow": true,
+        "filterByTypeOrSelect": "select",
+        "filterByTypeRunTime" : true
+      }
+    },
+    "backup": {
+      "tableIndividualColFilter": {
+        "allow": true,
+        "filterByTypeOrSelect": "select",
+        "filterByTypeRunTime" : true
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+.checkbook-container {
+  position: relative;
+  .remainChequeListModal {
+    border-top: 1px dashed #949494;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px 0px;
+  }
+  .pay_against_label {
+    border: 1px solid #d4d4d4;
+    height: 37px;
+    border-radius: 28px;
+    margin-top: 21px;
+    background: #f5f5f5;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+    color: #868686;
+  }
+  // .listBtnPosition {
+  //   // position: absolute;
+  //   // top: 24px;
+  //   // right: 25px;
+  //   // font-size: 12px;
+  //   // z-index: 10;
+  // }
+  .pendingReturnListBtn {
+    font-size: 14px;
+    border-radius: 4px 4px 0px 0px;
+  }
+  // .dateListFields .ant-calendar-picker-input{
+  //   border:1px solid red
+  // }
+  .dateListFields {
+    .c_k_table_0 .tableStyles-1 tr td,
+    .c_k_table_0 .tableStyles-1 tr th {
+      // padding: 0px 8px;
+    }
+    .submitBtn {
+      position: absolute;
+      bottom: 10px;
+    }
+    .c_k_table_0 .ant-table-cell .ant-form-item {
+      // border: 1px solid red !important;
+      margin-top:3px;
+      margin-bottom: 3px;
+    }
+  }
+}
+
+.mobile-web-view-container {
+  @media (max-width: 576px) {
+    .pendingReturnListBtn {
+      width: 100%;
+      border-radius: 5px;
+      font-size: 12px;
+      height: 34px;
+      line-height: 18px;
+      margin-top: 15px;
+      margin-bottom: -6px;
+    }
+  }
+}

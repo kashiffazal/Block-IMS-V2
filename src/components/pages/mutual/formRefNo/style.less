@@ -1,0 +1,60 @@
+.editRefContainer {
+  position: relative;
+  .link {
+    background: unset;
+    outline: none;
+    cursor: pointer;
+    transition: color 0.3s;
+    border: unset;
+    padding: 0px;
+    height: auto !important;
+    line-height: 21px !important;
+    position: absolute;
+    right: 0px;
+    font-size: 11px;
+    color: @link-color;
+    z-index: 10;
+  }
+
+  .joint_field {
+    .ant-input-group-addon,
+    .ant-input {
+      box-shadow: inset 0px -5px 10px -10px #0b203b;
+      /* border-radius: 2px !important; */
+    }
+    .ant-input-group-addon .ant-row {
+      /* border:1px solid green; */
+      margin-bottom: 0px;
+    }
+    .ant-input-group-addon:first-child {
+      border-radius: 4px 0px 0px 4px !important;
+    }
+    .ant-input-group-addon:last-child {
+      border-radius: 0px 4px 4px 0px !important;
+    }
+    .ant-input {
+      border-radius: 0px !important;
+      padding: 7px;
+    }
+    .branch-field-container{
+      border-left: 1px solid #d9d9d9;
+      margin-left: 11px;
+      height: 36px;
+      padding-left: 11px;
+      .ant-form-item{
+        .ant-select{
+        top: 2px; 
+        width: 85px;
+        }
+        .ant-select-selector{
+          border-radius: unset;
+        }
+      }
+    }
+  }
+}
+
+/* .form-style-1 .editRefContainer .ant-form-item { */
+/* border:2px solid red; */
+/* margin: 0px; */
+/* } */

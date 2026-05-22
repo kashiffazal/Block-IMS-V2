@@ -1,0 +1,29 @@
+Sukri - Show/Hide Setting
+On Account of - Show/Hide Setting
+
+- Create Import Form
+- Create Single Entry
+
+Import Form
+============
+Account Title / LC / Cont
+LC / Cont Date
+Item
+Variety = Gread (Option show/hide Setting)
+Origin
+Seller/Consignor/Expoter
+Quantity
+On Account of - Show / Hide
+Purchase Price (Per MT) ($) per kg / per pound
+Term
+Packing
+Remarks
+
+Add Additional Data on Modal
+============================
+GD Number (Option)
+BL Number
+BL Date
+
+- Show Conversion Rate on Payment
+- Import on Pound or KG in Setting

@@ -1,0 +1,166 @@
+{
+  "general": {
+    "floatDigit": {
+      "floatDecimalPoint": "2",
+      "floatDecimalFixed": true
+    },
+    "backup": {
+      "scheduleBackup": true,
+      "backupFor": "twicePerDay",
+      "backupTime": "",
+      "firstBackupTime": "01:04 PM",
+      "secondBackupTime": "06:06 AM",
+      "weekDay": null,
+      "weekDayTime": "",
+      "firstBackupDay": null,
+      "secondBackupDay": null,
+      "backupDay": null,
+      "cronJobId" : ""
+    },
+    "branchPrefixInTrCodeIM": false,
+    "branchPrefixInTrCodePO": false,
+    "branchPrefixInTrCodeSO": false,
+    "branchPrefixInTrCodeGJ": true,
+    "branchPrefixInTrCodePY": false,
+    "branchPrefixInTrCodeRE": false,
+    "branchPrefixInTrCodeEX": true,
+    "branchPrefixInTrCodeCH": false
+  },
+  "coa": {
+    "showDefaultAc": true,
+    "showSubGroupFieldInListCreation": true
+  },
+  "form": {
+    "general": {
+      "onAccountSystem": true,
+      "lotAndGodownSystem": true,
+      "allowMultiItemInSinglePO": true,
+      "allowMultiCompaniesAsBuyer": true
+    },
+    "po": {
+      "miltiBroker": true,
+      "miltiOnAccountOf": true,
+      "allowSukri": true,
+      "showSukriAllowSwitchOnPOForm": true,
+      "showSukriSwitchDefaultValue": false,
+      "buyerAsCompanyLabel": "Company",
+      "buyerAsCompanySubLabel": "Buyer",
+      "gjNarration": {
+        "purchase": "Purchased from {{seller}} {{item}}, {{no_of_bags}} Bags, WT-{{received_qty}}, @{{rate}}, Term {{term_days}}-Days",
+        "seller": "Purchased {{item}}, {{no_of_bags}} Bags, WT-{{received_qty}}, @{{rate}}, Term {{term_days}}-Days ",
+        "cash": "Purchased on cash",
+        "broker": "Purchased from {{seller}}, {{item}}, {{no_of_bags}} Bags, WT-{{received_qty}}, @{{rate}}, Term {{term_days}}-Days ",
+        "sukri": "Purchased from {{seller}} {{item}}, {{no_of_bags}} Bags, WT-{{received_qty}}, @{{rate}}, Term {{term_days}}-Days "
+      },
+      "allowPartialBrokery": false,
+      "sukriType": "1",
+      "sukriPercentage": "10",
+      "sukriFixed": "0"
+    },
+    "so": {
+      "miltiBroker": true,
+      "miltiOnAccountOf": true,
+      "allowSukri": true,
+      "showSukriAllowSwitchOnSOForm": true,
+      "showSukriSwitchDefaultValue": true,
+      "sellerAsCompanyLabel": "Company",
+      "sellerAsCompanySubLabel": "Seller",
+      "gjNarration": {
+        "purchase": "Sold to {{buyer}}, {{item}}, {{no_of_bags}} Bags, {{packing}}, WT-{{paid_qty}}, @{{rate}}, Terms {{term_days}}-Days",
+        "buyer": "Sold {{item}}, {{no_of_bags}} Bags, {{packing}}, WT-{{paid_qty}}, @{{rate}}, Terms {{term_days}}-Days",
+        "broker": "Sold to {{buyer}}, {{item}}, {{no_of_bags}} Bags, {{packing}}, WT-{{paid_qty}}, @{{rate}}, Terms {{term_days}}-Days",
+        "sukri": "Sold to {{buyer}}, {{item}}, {{no_of_bags}} Bags, {{packing}}, WT-{{paid_qty}}, @{{rate}}, Terms {{term_days}}-Days"
+      },
+      "allowPartialBrokery": false,
+      "sukriType": "1",
+      "sukriPercentage": "10",
+      "sukriFixed": "0"
+    },
+    "py": {
+      "allowMultiRemarksOnPOIMSelect": false,
+      "singleRemarksRequired": false,
+      "gjNarration": {
+        "debit": "Paid by {{paid_from}}, Ref {{ref_number}}  {{remarks}}",
+        "credit_cash": "Paid to {{paid_to}}, %[ Ref {{ref_number}}, {{item}} ]% {{remarks}}",
+        "credit_bank": "Paid to {{paid_to}}, Ref {{ref_number}}, {{item}}, {{remarks}}",
+        "debit_cash": "Paid by {{paid_from}}, %[ Ref {{ref_number}}, {{item}} ]% {{remarks}}",
+        "debit_bank": "Paid by {{paid_from}}, Ref {{ref_number}}, {{item}}, {{remarks}}"
+      },
+      "allowPaymentByRef": true,
+      "allowPaymentByRefOnTerm": true,
+      "allowPOAmount": true,
+      "allowPOAmountOnReceivingOrSoda": "1"
+    },
+    "re": {
+      "gjNarration": {
+        "debit_cash": "Rec from {{received_from}}, %[ {{ref_number_so_im}},{{so_item}} ]% , {{remarks}} ",
+        "credit_cash": "Rec {{received_in}}, %[ {{ref_number_so_im}}, {{so_item}} ]% , {{remarks}}",
+        "debit_bank": "Rec from {{received_from}}, %[ {{ref_number_so_im}},{{so_item}} ]% , {{remarks}} ",
+        "credit_bank": "Rec in {{received_in}},  %[ {{ref_number_so_im}}, {{so_item}} ]% , {{remarks}} ",
+        "debit_book": "Paid to {{received_from}},  %[ {{ref_number_po_im}}, {{po_item}} ]% , {{remarks}} ",
+        "credit_book": "Rec in {{received_in}},  %[ {{ref_number_so_im}}, {{so_item}} ]% , {{remarks}} "
+      },
+      "allowReceiptByRef": true,
+      "allowReceiptByRefOnTerm": true,
+      "allowSOAmount": true,
+      "allowSOAmountOnDeliveryOrSoda": "1"
+    },
+    "ex": {
+      "gjNarration": {
+        "debit": "Paid by {{paid_from}}, Ref {{ref_number}}  {{remarks}}",
+        "credit_cash": "Paid to {{paid_to}}, %[ Ref {{ref_number}}, {{item}} ]% {{remarks}}",
+        "credit_bank": "Paid to {{paid_to}}, Ref {{ref_number}}, {{item}}, {{remarks}}",
+        "debit_cash": "Paid by {{paid_from}}, %[ Ref {{ref_number}}, {{item}} ]% {{remarks}} {{ref_number}}",
+        "debit_bank": "Paid by {{paid_from}}, Ref {{ref_number}}, {{item}}, {{remarks}}"
+      },
+      "allowMultipleAccount": true,
+      "remarksRequired": false,
+      "allowExpenseByPORef": true,
+      "allowExpenseByLotRef": true,
+      "allowExpenseByGroup": true,
+      "allowExpenseByPOIMLOTRef": true,
+      "formTransactionType": "single"
+    },
+    "ch": {
+      "gjNarration": {
+        "debit_bank": "Rec chq from {{received_from}}, %[ {{ref_number_so_im}}, {{so_item}} ]% , {{remarks}}",
+        "credit_bank": "Rec chq in {{received_in}}, %[ {{ref_number_so_im}}, {{so_item}} ]% , {{remarks}}",
+        "debit_book": "Paid chq to %[ {{ref_number_po_im}}, {{po_item}} ]% , {{remarks}}",
+        "credit_book": "Rec chq from %[ {{ref_number_so_im}}, {{so_item}} ]% , {{remarks}}"
+      },
+      "allowCheckNumber": true,
+      "allowCheckBank": true,
+      "allowMultiChequeOnSO": true
+    },
+    "gj": {
+      "gjNarration": {
+        "debit": "Trs to {{ac_title_credit}}, Ref {{description}} ",
+        "credit": "Trs from {{ac_title_debit}}, Ref {{description}}"
+      }
+    }
+  },
+  "reporting": {
+    "debitCreditOrInOut": "1",
+    "negativeValues": {
+      "negativeWithMinus": false,
+      "negativeToBracket": true,
+      "negativeToPositive": false
+    },
+    "trailBalance": {
+      "showAccountType": "true",
+      "showDebitCreditLabelCol": "true",
+      "amountCol": {
+        "debitCreditCol": false,
+        "debitCreditAndBalanceCol": true,
+        "balanceCol": false,
+        "negativeWithMinus": false,
+        "negativeToBracket": false,
+        "negativeToPositive": false
+      }
+    },
+    "companyLogoWidth": {
+      "forInvoice": "150",
+      "forReports": "150"
+    }
+  }
+}

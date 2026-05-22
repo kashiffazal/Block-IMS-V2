@@ -1,0 +1,65 @@
+import React, { Component } from 'react';
+import { Row, Col } from 'antd';
+import { FormatNumber, arraySumByProperty } from '../../../services';
+
+class ViewGJEntryDetails extends Component {
+   render() {
+      const data = this.props.data;
+      const oData = this.props.otherData;
+      //console.log(oData);
+      return (
+         Object.keys(data).length > 0 &&
+         <React.Fragment>
+            <div className="gjEntryDetailsContainer">
+               <Row>
+                  <Col md={8} sm={8} xs={24}>
+                     <div><strong>Date:</strong><br />{oData.po_date}</div>
+                  </Col>
+                  <Col md={8} sm={8} xs={24}>
+                     <div><strong>PO No:</strong><br />{oData.po_number}</div>
+                  </Col>
+                  <Col md={8} sm={8} xs={24}>
+                     <div>
+                        <strong>Voucher No:</strong><br />{data[0].voucher_no}
+                     </div>
+                  </Col>
+               </Row>
+            </div>
+            <div className="gjEntryTable">
+               <table>
+                  <thead>
+                     <tr>
+                        <td>Accounts</td>
+                        <td>Debit</td>
+                        <td>Credit</td>
+                        <td>Description</td>
+                     </tr>
+                  </thead>
+                  <tbody>
+                     {data && data.map(i => {
+                        return (
+                           <tr key={i.id}>
+                              <td>{i.ac_name}</td>
+                              <td>{FormatNumber(i.debit, true)}</td>
+                              <td>{FormatNumber(i.credit, true)}</td>
+                              <td>{i.description}</td>
+                           </tr>
+                        )
+                     })}
+                  </tbody>
+                  <tfoot>
+                     <tr>
+                        <td>Total</td>
+                        <td>{FormatNumber(arraySumByProperty(data, 'debit'), true)}</td>
+                        <td>{FormatNumber(arraySumByProperty(data, 'credit'), true)}</td>
+                        <td></td>
+                     </tr>
+                  </tfoot>
+               </table>
+            </div>
+         </React.Fragment>
+      );//End return
+   }//End render
+}//End class
+
+export default ViewGJEntryDetails;
